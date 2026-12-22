@@ -1,0 +1,2 @@
+# Local setup
+Use Python 3.11, 3.12 or 3.13 and Cursor. Create a virtual environment (`python -m venv .venv`), activate it, install `python -m pip install -r requirements.txt`, run `python -m pip check`, then `python -m pytest -q`. Launch `python -m streamlit run app/main.py`. Windows PowerShell activation: `.venv\Scripts\Activate.ps1`; macOS/Linux: `source .venv/bin/activate`. No API key is needed. Record Python and dependency versions when troubleshooting.

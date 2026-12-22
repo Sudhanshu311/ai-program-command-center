@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the repository and accompanying book when used."
+title: "Nexus AI Program Command Center Companion Resources"
+authors:
+  - family-names: Bhatnagar
+    given-names: Sudhanshu
+type: software
+version: 0.1.0
+# DOI and repository URL will be added after publication.

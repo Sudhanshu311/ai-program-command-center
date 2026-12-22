@@ -1,0 +1,17 @@
+{
+  "chapter_id": "CH04",
+  "status": "NOT_RELEASED",
+  "release_type": "start",
+  "tag": "ch04-start-v1.0.0",
+  "dataset_version": null,
+  "schema_version": null,
+  "people_roster_version": null,
+  "golden_results_version": null,
+  "python_versions": [
+    "3.11",
+    "3.12",
+    "3.13"
+  ],
+  "test_evidence": null,
+  "approval": null
+}

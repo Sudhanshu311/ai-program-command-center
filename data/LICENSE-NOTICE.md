@@ -1,0 +1,1 @@
+Synthetic Nexus datasets are fictional. Proposed public dataset license: CC BY 4.0; final authorization and attribution notice required before publication. Sample data is provided for local testing only.

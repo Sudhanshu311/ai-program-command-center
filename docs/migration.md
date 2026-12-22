@@ -1,0 +1,1 @@
+Phase 3.2 flat app/data.py migrates to app/data/loader.py; tests/test_data.py to tests/unit/test_data.py. The starter can remain flat until migration; full directory skeleton is authoritative here. Run regression tests after migration.

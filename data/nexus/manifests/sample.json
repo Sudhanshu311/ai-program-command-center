@@ -1,0 +1,23 @@
+{
+  "dataset_version": "sample-v0.1",
+  "schema_version": "sample-v0.1",
+  "scenario_id": "SAMPLE-HEALTHY",
+  "record_counts": {
+    "workstreams": 2,
+    "teams": 2,
+    "systems": 2,
+    "releases": 1
+  },
+  "people_roster_version": null,
+  "status": "ILLUSTRATIVE",
+  "file_checksums": {
+    "releases.csv": "29d05c9b276e8e112f703b18d002a982cd919b2f85013f1e53b9ac2cca186fec",
+    "systems.csv": "963bcf0d2dfd8302259a7346f4a9946db6c8e8fc9605c0a3f7a6b2913c28f437",
+    "teams.csv": "261e0273c8d70cf7af56fe32f24d2a81d72d514d3bedf1a92226f59e119dd465",
+    "workstreams.csv": "7c20b55f5d442f9f612960c11173e20938a67f70a52b2287b8244ee409d8a5ee"
+  },
+  "golden_results_version": "sample-v0.1",
+  "compatible_chapters": [
+    "CH03"
+  ]
+}

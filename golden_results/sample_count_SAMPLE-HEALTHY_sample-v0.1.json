@@ -1,0 +1,11 @@
+{
+  "dataset_version": "sample-v0.1",
+  "scenario_id": "SAMPLE-HEALTHY",
+  "calculation_name": "sample_workstream_count",
+  "calculation_version": "1.0",
+  "expected_value_or_rubric": 2,
+  "test_case_ids": [
+    "TEST-SAMPLE-001"
+  ],
+  "status": "illustrative"
+}

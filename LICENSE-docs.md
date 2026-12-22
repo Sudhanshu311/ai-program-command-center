@@ -1,0 +1,1 @@
+Book manuscript and original book prose remain all rights reserved. Repository documentation is not automatically granted the software MIT license; a final documentation license notice must be approved before public release.
